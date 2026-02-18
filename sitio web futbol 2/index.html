@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rincón Futbolero | Liga Profesional</title>
+    <style>
+        :root { --azul: #003057; --blanco: #ffffff; --gris: #f4f7f6; --oro: #ffcc00; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: var(--azul); margin: 0; padding: 0; color: #333; }
+        .header { text-align: center; color: var(--blanco); padding: 20px; }
+        .header h1 { margin: 0; font-size: 1.8em; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .nav-tabs { display: flex; justify-content: center; background: rgba(255,255,255,0.1); padding: 5px; position: sticky; top: 0; z-index: 100; backdrop-filter: blur(5px); }
+        .tab { color: white; padding: 12px 20px; cursor: pointer; border-bottom: 3px solid transparent; font-size: 0.9em; transition: 0.3s; }
+        .tab.active { border-bottom: 3px solid var(--oro); font-weight: bold; }
+        
+        .container { max-width: 600px; margin: 15px auto; padding: 0 10px; }
+        
+        /* Scroll de Fechas */
+        .date-scroll { display: flex; overflow-x: auto; background: white; padding: 10px; gap: 10px; border-radius: 8px; margin-bottom: 15px; scrollbar-width: none; }
+        .date-scroll::-webkit-scrollbar { display: none; }
+        .date-item { text-align: center; min-width: 70px; cursor: pointer; padding: 10px; border-radius: 6px; color: #555; font-size: 0.75em; border: 1px solid #eee; transition: 0.2s; }
+        .date-item.active { background: var(--azul); color: white; border-color: var(--azul); font-weight: bold; }
+
+        /* Tarjetas y Tablas */
+        .card { background: var(--blanco); border-radius: 12px; padding: 15px; margin-bottom: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+        .zona-header { background: var(--oro); color: #000; padding: 10px; margin: 20px 0 8px; font-weight: bold; border-radius: 6px; text-align: center; font-size: 0.9em; }
+        
+        table { width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden; font-size: 0.85em; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        th { background: #f8f9fa; padding: 12px 8px; color: #666; font-weight: 600; border-bottom: 2px solid #eee; }
+        td { padding: 12px 8px; text-align: center; border-bottom: 1px solid #f1f1f1; }
+        .team-cell { text-align: left; display: flex; align-items: center; gap: 8px; font-weight: 500; }
+        .
